@@ -61,7 +61,7 @@ services:
       - /var/lib/postgresql
 
   valkey:
-    image: valkey/valkey:9.1.2@sha256:418652cfb58ef879d4978c33553735d7147016032d5aefaa14c828e611eb9dfd
+    image: valkey/valkey:9.2.2@sha256:1789cb9924bde095461d6d1f4543deefa5929aaff7808a86f4b8f0f275a60b91
     init: true
     # Không persistence (chỉ chứa dữ liệu dựng lại được). noeviction: không âm thầm xóa bộ đếm rate-limit (§7.1).
     command:
